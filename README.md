@@ -236,3 +236,15 @@ Use `--dry-run` to verify the selected studies without sending recreation reques
 ```py
 python3 scripts/recreate_network-modifications_sharing_links.py --study-uuids {{STUDY_UUID}} --dry-run
 ```
+
+## Recreate the sharing links of the network modifications nested in composites
+To be run right after the deployment of the version in which directory-server deletes the `STUDY_NODE_NETWORK_MODIFICATION` sharing links.
+network-modification-server finds the groups holding modification-references nested in composites and asks the recreation of their sharing links, which registers them as `STUDY_NODE`:
+```py
+python3 scripts/recreate_composite_network-modifications_sharing_links.py
+```
+
+Use `--dry-run` to only count the groups to process, without sending recreation requests:
+```py
+python3 scripts/recreate_composite_network-modifications_sharing_links.py --dry-run
+```

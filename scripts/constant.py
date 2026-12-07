@@ -175,6 +175,8 @@ RECREATE_MODIFICATIONS_INDEX = MODIFICATION_SERVER_URL + "/supervision/network-m
 REINDEX_MODIFICATIONS = MODIFICATION_SERVER_URL + "/supervision/network-modifications/reindex?networkUuid={networkUuid}"
 GET_MODIFICATIONS_NETWORK_UUIDS = MODIFICATION_SERVER_URL + "/supervision/network-modifications/network-uuids"
 PUT_COMPOSITES = MODIFICATION_SERVER_URL + "/network-composite-modifications/{uuid}"
+GET_GROUPS_WITH_REFERENCES_IN_COMPOSITES = MODIFICATION_SERVER_URL + "/supervision/composite-sharing-links/groups"
+RECREATE_COMPOSITE_SHARING_LINKS = MODIFICATION_SERVER_URL + "/supervision/composite-sharing-links/recreate"
 
 # CASES
 GET_ALL_CASES = CASE_SERVER_URL + "/supervision/cases"
