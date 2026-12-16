@@ -154,11 +154,11 @@ GRAFANA_URL = HTTP_PROTOCOL + GRAFANA_HOSTNAME + GRAFANA_API
 GRAFANA_COOKIES = {}
 GRAFANA_HEADERS = {'X-Disable-Provenance': 'true', 'Cookie' : ''}
 
-# INDEXED ELEMENTS
-GET_DIRECTORY_ELEMENTS_COUNT = DIRECTORY_SERVER_URL + "/supervision/elements/indexation-count"
-GET_DIRECTORY_ELEMENTS_INDEX_NAME = DIRECTORY_SERVER_URL + "/supervision/elements/index-name"
-RECREATE_ELEMENTS_INDEX = DIRECTORY_SERVER_URL + "/supervision/elements/index"
-REINDEX_ELEMENTS = DIRECTORY_SERVER_URL + "/supervision/elements/reindex"
+# INDEXED ELEMENTS. Elements are in directory server but supervision tools are in explore server
+GET_DIRECTORY_ELEMENTS_COUNT = EXPLORE_SERVER_URL + "/supervision/elements/indexation-count"
+GET_DIRECTORY_ELEMENTS_INDEX_NAME = EXPLORE_SERVER_URL + "/supervision/elements/index-name"
+RECREATE_ELEMENTS_INDEX = EXPLORE_SERVER_URL + "/supervision/elements/index"
+REINDEX_ELEMENTS = EXPLORE_SERVER_URL + "/supervision/elements/reindex"
 
 
 # INDEXED ELEMENTS
