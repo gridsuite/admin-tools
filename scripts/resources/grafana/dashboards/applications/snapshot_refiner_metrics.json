@@ -578,7 +578,7 @@
           "disableTextWrap": false,
           "editorMode": "builder",
           "exemplar": true,
-          "expr": "snapshot_refiner_total_time_seconds_max",
+          "expr": "executor_worker_total_time_seconds_max",
           "fullMetaSearch": false,
           "includeNullMetadata": true,
           "instant": false,
