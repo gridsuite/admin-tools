@@ -12,12 +12,7 @@ import constant
 # @author Maissa Souissi <maissa.souissi at rte-france.com>
 #
 
-def get_groups_with_references_in_composites():
-    response = requests.get(constant.GET_GROUPS_WITH_REFERENCES_IN_COMPOSITES, timeout=300)
-    response.raise_for_status()
-    return response.json()
-
-def recreate_composite_sharing_links():
-    response = requests.post(constant.RECREATE_COMPOSITE_SHARING_LINKS, headers=constant.SUPERVISION_USER_ID_HEADERS, timeout=600)
+def recreate_modification_references_sharing_links():
+    response = requests.post(constant.RECREATE_MODIFICATION_REFERENCES_SHARING_LINKS, headers=constant.SUPERVISION_USER_ID_HEADERS, timeout=600)
     response.raise_for_status()
     return response.json()
