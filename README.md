@@ -114,9 +114,10 @@ curl localhost:7000/api/dashboards/uid/{{DASHBOARD_UID}} > new_dashboard.json
 Edit "new_dashboard.json" file, then :
 - replace "uid" value by a new value corresponding to a UUID (you can use https://www.uuidgenerator.net/)
 - remove all those properties :
-    - the root "id" (you can set it to null)
     - "meta"
     - "dashboard" (the content of the "dashboard" field will become the whole JSON)
+    - the root "id" (you can set it to null)
+- replace all occurences of local prometheus datasource uid by "${DS_PROMETHEUS}"
 
 *Note: check **resources/grafana/dashboards/users-metrics.json** for a working template file*
 
