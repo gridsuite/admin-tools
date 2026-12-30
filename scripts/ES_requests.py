@@ -37,7 +37,7 @@ print("\n")
 # Just getting an enlightening url opportunistically from here because it exists
 # TODO better ?
 plateformName = get_plateform_info()['redirect_uri']
-elasticsearch_ip, elasticsearch_url = get_elasticsearch_host(constant.DIRECTORY_SERVER_HOSTNAME)
+elasticsearch_ip, elasticsearch_url = get_elasticsearch_host(constant.EXPLORE_SERVER_HOSTNAME)
 
 if not check_status_elasticsearch(elasticsearch_url) : sys.exit()
 print("\n")
